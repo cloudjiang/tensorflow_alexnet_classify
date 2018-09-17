@@ -4,3 +4,6 @@
 test/
 tmp/
 train/
+validate/
+config.bat
+node_modules
